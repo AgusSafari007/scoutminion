@@ -114,7 +114,7 @@ Outputs land in `out/<run>/brief-<date>.md`; memory persists in
 
 ## Demo
 
-- **Video (2:46):** VIDEO_URL_TBD — workflow walkthrough, the 15/15 test
+- **Video (2:46):** https://www.youtube.com/watch?v=0EsoTfHNlnE — workflow walkthrough, the 15/15 test
   suite, and the recorded real-model runs below.
 - **Recorded runs:** `examples/brief-run1-2026-11-30.md` (4/4 listings
   extracted with a real model, ranked with reasons) and
