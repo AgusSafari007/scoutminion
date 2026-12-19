@@ -1,0 +1,11 @@
+Sample listing snapshot captured 2026-11-30 for reproducible demos; facts paraphrased from the official listing.
+
+Gnome Tavern Hackathon | Gno.land
+Platform: DoraHacks
+Build anything real on the Gno.land testnet (Onyx). Your project must be deployed and working on the testnet, with a public code repository, a README, and a demo showing the project working. Project names may not start with "Gno".
+Submission deadline: Friday, December 18, 2026, 09:00 WITA (Asia/Makassar).
+Prize pool: US$20,000 in GNOT (1st $2,000, 2nd $1,000, fourteen Builder Awards of $500, plus a Builder Retention pool).
+Entry fee: Free.
+Format: Fully online / virtual. Solo participants and teams are both welcome; no country restriction.
+Presentation: No live presentation or video call. Judging is based on the written submission and demo materials only.
+Judging criteria: technical quality, user appeal, creativity, documentation and demo.

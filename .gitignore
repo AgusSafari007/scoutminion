@@ -1,0 +1,8 @@
+.venv/
+.env.local
+__pycache__/
+*.pyc
+out/
+data/state/
+.openminion/state/
+.openminion/sessions/

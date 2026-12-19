@@ -1,0 +1,11 @@
+Sample listing snapshot captured 2026-11-30 for reproducible demos; facts paraphrased from the official listing.
+
+Cortensor Hackathon #5
+Platform: DoraHacks
+A builder round for Cortensor Mainnet Full Alpha. Build a small, working agent with the OpenMinion 0.1 Python SDK and report which SDK building blocks you tested, what worked, and what broke. Submission is a pull request to the dedicated hackathon repository with a public project repo, a README, and a 1-5 minute recorded demo video.
+Submission deadline: Saturday, December 19, 2026, 15:59 WITA (Asia/Makassar) (December 18, Pacific Time).
+Prize pool: $1,150 total, paid in $COR (1st $500, 2nd $300, 3rd $200, 4th $100, 5th $50; 50% liquid upfront, 50% in a one-month staking lock).
+Entry fee: Free.
+Format: Virtual / online. Prizes are awarded per project; solo builders welcome.
+Presentation: No live presentation. Judging is based on the submission only.
+Judging criteria: working functionality 25%, OpenMinion SDK usage 20%, reproducibility and demo 20%, building-block findings and feedback 25%, relevance 10%.

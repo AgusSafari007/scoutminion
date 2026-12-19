@@ -1,0 +1,11 @@
+Sample listing snapshot captured 2026-11-30 for reproducible demos; facts paraphrased from the official listing summary.
+
+Terminal 3 Build+Scale Agent Micro Grant
+Platform: DoraHacks
+Micro-grants for trusted AI agents built on the Terminal 3 Developer Platform that already show early user adoption.
+Submission deadline: December 24, 2026, 15:59 UTC.
+Prize pool: US$1,800 cash micro-grant pool for the top 2 builders, plus Terminal 3 credits.
+Entry fee: No entry fee.
+Format: Virtual / online, open worldwide.
+Presentation: No live presentation stated.
+Judging criteria: judged 80% on traction — real usage measured in unique-DID credit usage — and 20% on product quality. The program suits agents that already have users, not fresh prototypes.
